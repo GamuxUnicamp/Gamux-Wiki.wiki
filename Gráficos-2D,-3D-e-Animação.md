@@ -124,4 +124,4 @@
 ***
 
 # **Programação de Gráficos**
-**Página principal**: [Programação de Gráficos - Programação de Jogos, Game Design e Game Engines](https://github.com/GamuxUnicamp/wiki/wiki/Programa%C3%A7%C3%A3o%2C-Game-Design-e-Engines#programa%C3%A7%C3%A3o-de-gr%C3%A1ficos)
+**Página principal**: [Programação de Gráficos - Programação de Jogos, Game Design e Game Engines](https://github.com/GamuxUnicamp/Gamux-Wiki/wiki/Programa%C3%A7%C3%A3o-de-Jogos%2C-Game-Design-e-Game-Engines#programa%C3%A7%C3%A3o-de-gr%C3%A1ficos)
