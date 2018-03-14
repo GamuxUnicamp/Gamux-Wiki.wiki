@@ -15,7 +15,7 @@
   * [Wiki no Reddit](https://www.reddit.com/r/audioengineering/wiki/index)
 
 # Programação de Áudio
-**Página principal**: [Programação de Áudio - Programação de Jogos, Game Design e Game Engines](https://github.com/GamuxUnicamp/wiki/wiki/Programa%C3%A7%C3%A3o,-Game-Design-e-Engines#programa%C3%A7%C3%A3o-de-%C3%81udio)
+**Página principal**: [Programação de Áudio - Programação de Jogos, Game Design e Game Engines](https://github.com/GamuxUnicamp/Gamux-Wiki/wiki/Programa%C3%A7%C3%A3o-de-Jogos%2C-Game-Design-e-Game-Engines#programa%C3%A7%C3%A3o-de-%C3%81udio)
 
 # Programas de criação e edição
   * [Bfxr by increpare](https://www.bfxr.net/)
