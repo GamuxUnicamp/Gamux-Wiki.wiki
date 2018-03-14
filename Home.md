@@ -43,7 +43,7 @@ Fazer jogos é difícil; menos pela prática em si, e mais pela intimidadora tar
 Jams são importantes porque elas restringem os participantes de uma maneira criativa; existe um tempo fixo, existem temas que devem ser utilizados no jogo, e principalmente, existem pessoas motivadas à se dedicarem integralmente na tarefa de criar um jogo no pequeno tempo disponível. São momentos de aprendizado, dedicação, criatividade e exclusividade para uma prática em que é muito difícil se ter algo satisfatório produzindo sozinho ("Será que posso adicionar mais features no jogo? Será que posso melhorar o desenho? Será que já posso pedir para outras pessoas testarem o jogo?"). São também uma ótima oportunidade de começar a se criar um portfólio de jogos produzidos, completos ou não.
 
 ## Vocês lidam com eSports?
-Não no momento. Caso tenha interesse em competições de jogos, entre em contato com nossos amigos da [Unicamp eSports League](https://pt-br.facebook.com/UnicampESportsLeague/).
+Não no momento. Caso tenha interesse em competições de jogos, entre em contato com nossos amigos da [Unicamp Tritons](https://www.facebook.com/TritonsUnicamp/).
 
 ## A Gamux...
 O.
