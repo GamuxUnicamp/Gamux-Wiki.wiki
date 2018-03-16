@@ -5,6 +5,8 @@
 # **Comece aqui!**
 A **The Game Programming Wiki** é um ótimo repositório de informação, mas saiu do ar indefinidamente. Abaixo, algumas de suas páginas arquivadas mais importantes - leituras indispensáveis para quem quer começar a programar jogos. Há também, por exemplo, a seção de Indie Resources do PixelProspector, que propõe um guia para desenvolvimento de jogos similar ao nosso.
 * [Beginner FAQ - GPWiki](https://web.archive.org/web/20150202025847/http://content.gpwiki.org/index.php/Beginner_FAQ)
+* [ellisonleao/magictools: A list of Game Development resources to make magic happen. - GitHub](https://github.com/ellisonleao/magictools/)
+* [Free Game Resources - LOVE](https://love2d.org/wiki/Free_Game_Resources)
 * [How do I get Started - GPWiki](https://web.archive.org/web/20150311090120/http://content.gpwiki.org/index.php/How_do_I_get_Started)
 * [Indie Game Dev FAQ - I'm Vine.](http://www.vine2d.com/post/17243872646/indie-game-dev-faq)
 * [Indie Resources - PixelProspector](http://www.pixelprospector.com/indie-resources/)
@@ -14,7 +16,7 @@ A **The Game Programming Wiki** é um ótimo repositório de informação, mas s
 
 ***
 
-# **Programação**
+# **Programação (organizado por conceitos)**
 * ## Desenvolvimento de jogos
   * [Amit's Game Programming Information - Stanford Computer Science](http://www-cs-students.stanford.edu/%7Eamitp/gameprog.html)
   * [Beginning Game Programming v2.0 - Lazy Foo' Productions](http://www.lazyfoo.net/tutorials/SDL/index.php)
@@ -30,6 +32,15 @@ A **The Game Programming Wiki** é um ótimo repositório de informação, mas s
   * [The Poor Man's Netcode - Networking and Multiplayer - GameDev.net](https://www.gamedev.net/articles/programming/networking-and-multiplayer/the-poor-mans-netcode-r4851/)
   * [UDP vs. TCP - Gaffer On Games](https://gafferongames.com/post/udp_vs_tcp/)
   * [What Every Programmer Needs To Know About Game Networking - Gaffer On Games](https://gafferongames.com/post/what_every_programmer_needs_to_know_about_game_networking/)
+* ## Desmontagens e códigos-fonte:
+  * [Código-fonte da Build Engine - Ken Silverman](http://advsys.net/ken/buildsrc/)
+  * [Código-fonte de jogos da id Software](https://github.com/id-Software)
+  * [Código-fonte do Marathon Infinity](http://infinitysource.bungie.org/)
+  * [Código-fonte do Sim City](https://github.com/SimHacker/micropolis)
+  * [Código-fonte do Space Engineers](https://github.com/KeenSoftwareHouse/SpaceEngineers)
+  * [Código-fonte de Star Wars: Jedi Knight Academy](https://archive.org/details/jediacademy_source)
+  * [Desmontagem de jogos da série Phantasy Star - Phantasy Star Cave](http://pscave.com/dow/disassemblies/)
+  * [Desmontagem de Pokémon Red e Blue](https://github.com/pret/pokered)
 * ## Física
   * [Box2D - erincatto - GitHub](https://github.com/erincatto/Box2D)
   * [Collision detection for dummies - Wildbunny](https://wildbunny.co.uk/blog/2011/04/20/collision-detection-for-dummies/)
@@ -45,9 +56,6 @@ A **The Game Programming Wiki** é um ótimo repositório de informação, mas s
   * [Red Blob Games - Amit Patel](https://www.redblobgames.com/)
   * [Understanding Goal-Based Vector Field Pathfinding - Sidney Durant - Envato Tuts+](https://gamedevelopment.tutsplus.com/tutorials/understanding-goal-based-vector-field-pathfinding--gamedev-9007)
   * [What is AI? - Lazy Foo' Productions](http://lazyfoo.net/articles/article08/index.php)
-* ## Linguagens específicas
-  * [Invent with Python](http://inventwithpython.com/)
-  * [The C Book](http://publications.gbdirect.co.uk/c_book/)
 * ## Padrões de Design
   * [Data-Oriented Design](http://www.dataorienteddesign.com/dodmain/dodmain.html)
   * [Data-Oriented Design (Or Why You Might Be Shooting Yourself in The Foot With OOP) – Games from Within](http://gamesfromwithin.com/data-oriented-design)
@@ -67,6 +75,33 @@ A **The Game Programming Wiki** é um ótimo repositório de informação, mas s
   * [Particle Engines - Lazy Foo' Productions](http://lazyfoo.net/tutorials/SDL/38_particle_engines/index.php)
   * [Principles of Lighting and Rendering with John Carmack at QuakeCon 2013](https://www.youtube.com/watch?v=IyUgHPs86XM)
   * [Real-Time Rendering Resources](http://www.realtimerendering.com/)
+
+# **Programação (organizado por ferramentas e linguagens)**
+## **Aviso**: Leia a [wiki do /r/learnprogramming](https://www.reddit.com/r/learnprogramming/wiki/faq#wiki_getting_started)!
+* ## C
+  * [The C Book](http://publications.gbdirect.co.uk/c_book/)
+* ## C++
+  * [C++ Tutorial](https://www.tutorialspoint.com/cplusplus/index.htm)
+  * [Javascript Tutorial](https://www.tutorialspoint.com/javascript/index.htm)
+  * [Learn C++](http://www.learncpp.com/)
+* ## C#
+  * [C# Tutorial](https://www.tutorialspoint.com/csharp/index.htm)
+  * [Learn C# - Free Interactive C# Tutorial](https://www.learncs.org/)
+* ## DirectX
+  * [DirectXTutorial.com](http://www.directxtutorial.com/)
+* ## Java
+  * [Java Tutorial](https://www.tutorialspoint.com/java/index.htm)
+* ## Javascript
+  * [HTML5 Canvas](https://www.w3schools.com/html/html5_canvas.asp)
+  * [JavaScript Tutorial](https://www.w3schools.com/js/default.asp)
+* ## Lua
+  * [Learn Lua in 15 Minutes](http://tylerneylon.com/a/learn-lua/)
+* ## Python
+  * [Invent with Python](http://inventwithpython.com/invent4thed/)
+  * [Program Arcade Games With Python And Pygame](http://programarcadegames.com/)
+  * [Python Tutorial](https://www.tutorialspoint.com/python/index.htm)
+* ## Ruby
+  * [Why's (Poignant) Guide to Ruby](http://poignant.guide/book/)
 
 ***
 
