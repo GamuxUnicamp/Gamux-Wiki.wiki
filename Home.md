@@ -46,4 +46,4 @@ Jams são importantes porque elas restringem os participantes de uma maneira cri
 Não no momento. Caso tenha interesse em competições de jogos, entre em contato com nossos amigos da [Unicamp Tritons](https://www.facebook.com/TritonsUnicamp/).
 
 ## A Gamux...
-O.
+O correto é **o** Gamux.
