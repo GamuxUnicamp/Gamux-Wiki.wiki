@@ -23,7 +23,7 @@ As responsabilidades organizacionais do Gamux na Unicamp são divididas entre co
   * **Atribuições**: Gerenciamento dos projetos (jogos) que estão sendo feitos no Gamux; escolha do horário de desenvolvimento; divisão das tarefas; controle das sprints; definição de prazos para entrega; etc.
 
 # Sede PUC-Campinas
-Em breve!
+* ## **Coordenador Geral**: Tácio Barreto Nascimento
 
 # Sede FACAMP
 Em breve!
