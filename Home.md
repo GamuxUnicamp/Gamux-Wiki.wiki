@@ -21,12 +21,15 @@ A gestão do grupo é constítuida em maioria por estudantes de computação da 
 ## Como participar do Gamux?
 Recomenda-se participar de nossos eventos, listados na aba ao lado. Anualmente organizamos votações para a coordenadoria do grupo com cada coordenador escolhendo seus assessores no ano seguinte, então o envolvimento é essencial para marcar sua presença nas nossas atividades. Caso queira interagir com nossa comunidade, temos [página no Facebook](https://www.facebook.com/Gamux/), [grupo no Whatsapp e lista de e-mail](http://www.gamux.com.br/call-to-action/).
 
-Não existe um processo seletivo para admissão no Gamux; contamos apenas com o seu interesse em adquirir experiência e fazer parte de nossos projetos e eventos.
+Não existe um processo seletivo para admissão no Gamux; contamos apenas com o seu interesse em adquirir experiência administrativa gerindo o grupo, em fazer parte de nossos projetos e eventos e, acima de tudo, em aprender.
 
-## Não possuo experiência prévia com programação ou qualquer outra técnica usada no desenvolvimento de jogos. Ainda posso fazer parte?
+## Não sou da gestão do Gamux. Ainda posso ir nas reuniões semanais do grupo?
+Sim, todos são bem-vindos. Caso queira contribuir para as pautas de nossas reuniões, inscreva-se na nossa [lista de e-mail](http://www.gamux.com.br/call-to-action/).
+
+## Não possuo experiência prévia com programação ou qualquer outra técnica usada no desenvolvimento de jogos. Ainda posso fazer parte do Gamux?
 Sim, venha aprender conosco.
 
-## Não sou matriculado em nenhuma das sedes. Ainda posso fazer parte?
+## Não sou matriculado em nenhuma das sedes. Ainda posso fazer parte do Gamux?
 Sim.
 
 ## O que é uma Game Jam?
@@ -42,8 +45,8 @@ Fazer jogos é difícil; menos pela prática em si, e mais pela intimidadora tar
 
 Jams são importantes porque elas restringem os participantes de uma maneira criativa; existe um tempo fixo, existem temas que devem ser utilizados no jogo, e principalmente, existem pessoas motivadas à se dedicarem integralmente na tarefa de criar um jogo no pequeno tempo disponível. São momentos de aprendizado, dedicação, criatividade e exclusividade para uma prática em que é muito difícil se ter algo satisfatório produzindo sozinho ("Será que posso adicionar mais features no jogo? Será que posso melhorar o desenho? Será que já posso pedir para outras pessoas testarem o jogo?"). São também uma ótima oportunidade de começar a se criar um portfólio de jogos produzidos, completos ou não.
 
-## Vocês lidam com eSports?
-Não no momento. Caso tenha interesse em competições de jogos, entre em contato com nossos amigos da [Unicamp Tritons](https://www.facebook.com/TritonsUnicamp/).
+## O Gamux lida com eSports?
+Não no momento. Caso tenha interesse em competições de jogos, entre em contato com nossos amigos da [Unicamp Tritons](https://www.facebook.com/TritonsUnicamp/). Se quiser aprender sobre como fazer um jogo que eventualmente ganhe um cenário competitivo, que tal começar pela [nossa página da wiki de Programação de Jogos, Game Design e Game Engines](https://github.com/GamuxUnicamp/Gamux-Wiki/wiki/Programa%C3%A7%C3%A3o-de-Jogos%2C-Game-Design-e-Game-Engines)?
 
 ## A Gamux...
-O correto é "**o** Gamux".
+Por acordo comum, o correto é "**o** Gamux".
