@@ -7,6 +7,7 @@
 
 **Eventos**
 * [[Reuniões Semanais do Gamux]]
+  * [[Atas de Reunião]]
 * [[Game Jams do Gamux]]
 * [[Workshops do Gamux]]
 
