@@ -82,24 +82,30 @@ A **The Game Programming Wiki** é um ótimo repositório de informação, mas s
   * [The C Book](http://publications.gbdirect.co.uk/c_book/)
 * ## C++
   * [C++ Tutorial](https://www.tutorialspoint.com/cplusplus/index.htm)
-  * [Javascript Tutorial](https://www.tutorialspoint.com/javascript/index.htm)
+  * [Stack Overflow - c++ faq - The Definitive C++ Book Guide and List](https://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list)
 * ## C#
+  * [.NET In-Browser Tutorial](https://www.microsoft.com/net/tutorials/csharp/getting-started)
   * [C# Tutorial](https://www.tutorialspoint.com/csharp/index.htm)
   * [Learn C# - Free Interactive C# Tutorial](https://www.learncs.org/)
 * ## DirectX
   * [DirectXTutorial.com](http://www.directxtutorial.com/)
 * ## Java
+  * [Cave of Programming - Java for Complete Beginners](https://courses.caveofprogramming.com/p/java-for-complete-beginners)
   * [Java Tutorial](https://www.tutorialspoint.com/java/index.htm)
+  * [The Java™ Tutorials](http://docs.oracle.com/javase/tutorial/)
 * ## Javascript
+  * [Eloquent JavaScript](http://eloquentjavascript.net/)
   * [HTML5 Canvas](https://www.w3schools.com/html/html5_canvas.asp)
   * [JavaScript Tutorial](https://www.w3schools.com/js/default.asp)
 * ## Lua
   * [Learn Lua in 15 Minutes](http://tylerneylon.com/a/learn-lua/)
 * ## Python
+  * [Wiki do /r/learnpython](https://www.reddit.com/r/learnpython/wiki/index)
   * [Invent with Python](http://inventwithpython.com/invent4thed/)
   * [Program Arcade Games With Python And Pygame](http://programarcadegames.com/)
   * [Python Tutorial](https://www.tutorialspoint.com/python/index.htm)
 * ## Ruby
+  * [RubyMonk - Interactive Ruby tutorials](https://rubymonk.com/)
   * [Why's (Poignant) Guide to Ruby](http://poignant.guide/book/)
 
 ***
