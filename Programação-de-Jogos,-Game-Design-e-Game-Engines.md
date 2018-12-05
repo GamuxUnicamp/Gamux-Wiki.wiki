@@ -83,7 +83,6 @@ A **The Game Programming Wiki** é um ótimo repositório de informação, mas s
 * ## C++
   * [C++ Tutorial](https://www.tutorialspoint.com/cplusplus/index.htm)
   * [Javascript Tutorial](https://www.tutorialspoint.com/javascript/index.htm)
-  * [Learn C++](http://www.learncpp.com/)
 * ## C#
   * [C# Tutorial](https://www.tutorialspoint.com/csharp/index.htm)
   * [Learn C# - Free Interactive C# Tutorial](https://www.learncs.org/)
@@ -187,7 +186,7 @@ A **The Game Programming Wiki** é um ótimo repositório de informação, mas s
   * [Unreal Engine 4 Community Tutorials - Epic Wiki](https://wiki.unrealengine.com/Category:Tutorials)
   * [Video Tutorials - Unreal Engine](https://docs.unrealengine.com/latest/INT/Videos/)
   * [Website oficial](http://unrealengine.com)
-## Listas comparativa de Game Engines
+## Listas comparativas de Game Engines
   * [Game Engines - GPWiki](https://web.archive.org/web/20110810023309/www.gpwiki.org/index.php/Game_Engines) (desatualizada mas extensiva)
   * [The Big List of Game Making Tools - PixelProspector](http://www.pixelprospector.com/the-big-list-of-game-making-tools/)
 ## **Workshops do Gamux**
