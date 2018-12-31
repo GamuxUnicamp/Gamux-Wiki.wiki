@@ -6,9 +6,15 @@ Nessa página, os responsáveis por cada workshop realizado em 2018 disponibiliz
 ## Godot
 
 ## Ren'Py
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Ren%E2%80%99Py_Logo_6-13-6_200x307px.png" alt=""/>
+</p>
+
 Ren'Py é uma ferramenta para criação de Visual Novels. Nesse workshop, explicamos brevemente o que é uma Visual Novel e demonstramos a utilização da ferramenta.
 
 Os slides utilizados durante o workshop estão disponíveis para download [aqui](https://drive.google.com/open?id=18oXc0IzSndC3cMLsU8D4pnYHPIa3l7Xm). Há o processo de instalação da ferramenta, como utilizá-la e comandos da sintaxe do Ren'Py.
+
+Site oficial da ferramenta (download, documentação etc): https://renpy.org/
 
 ## Krita
 
