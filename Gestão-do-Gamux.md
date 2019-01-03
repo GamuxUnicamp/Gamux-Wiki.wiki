@@ -8,16 +8,16 @@ As responsabilidades organizacionais do Gamux na Unicamp são divididas entre co
 
 Apesar da divisão de responsabilidades entre as coordenadorias, as discussões são realizadas entre todos os coordenadores durante a organização das atividades do Gamux. Buscamos sempre ajudar uns aos outros intercalando e distribuindo as tarefas.
 
-* ## **Coordenadora de Comunicação**: Ana Clara
-  * **Contato**: anaclara.zoppiserpa@gmail.com
+* ## **Coordenadores de Divulgação**: Ana Clara, Tomás
+  * **Contatos**: anaclara.zoppiserpa@gmail.com, tomas.carciofi@gmail.com
   * **Atribuições**: divulgar os eventos, fazer o grupo se tornar mais conhecido e alcançável dentro da Unicamp. Gerir página do Facebook, lista de e-mail, website e Google Agenda.
 
 * ## **Coordenador de Produtos**: Arthur
   * **Contato**: artuts874@gmail.com
   * **Atribuições**: idealizar e criar novos produtos para o Gamux.
 
-* ## **Coordenador de Relações Exteriores**: Tomás
-  * **Contato**: tomas.carciofi@gmail.com
+* ## **Coordenador de Relações Exteriores**: Rodrigo
+  * **Contato**: rodrigo@co-labore.com
   * **Atribuições**: se conectar com grupos parceiros (Fog, USPGameDev, Fatec de Americana, etc), procurar por oportunidades para o Gamux se impor no cenário de cultura de jogos do país, divulgar nossa imagem, propor palestras e cursos para o Gamux ministrar fora da Unicamp. Conhecer o cenário da comunidade de jogos da região e escolher palestrantes para as aberturas das game jams. Manter contato com as outras sedes.
 
 * ## **Coordenadora de Aquisição de Membros**: Marianna
