@@ -6,7 +6,7 @@
 * ## Gráficos 2D sem direitos autorais
   * [Game-icons.net](http://game-icons.net/)
   * [GameTextures.com](https://www.gametextures.com/)
-  * [MakeHuman](http://www.makehuman.org/)
+  * [MakeHuman](http://www.makehumancommunity.org/)
   * [OpenGameArt.org](https://opengameart.org/)
   * [The Independent Gaming Source's Assemblee Competition: Part One](http://www.derekyu.com/tigs/assemblee/)
 * ## Programas
