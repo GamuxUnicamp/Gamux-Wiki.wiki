@@ -16,3 +16,4 @@
 * [[Gráficos 2D, 3D e Animação]]
 * [[Áudio e Música]]
 * [[Sobre a Indústria de Jogos]]
+* [[Guia de Prêmios e Festivais]]
