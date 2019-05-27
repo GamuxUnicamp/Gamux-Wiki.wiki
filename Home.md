@@ -13,7 +13,7 @@ Acompanhe-nos em nossas redes sociais!
 # Perguntas Frequentes:
 
 ## Qual é o objetivo do Gamux?
-Nosso objetivo é divulgar o conhecimento sobre o desenvolvimento e a indústria de jogos, principalmente digitais, para o maior público-alvo possível. Para isso, atualmente organizamos palestras, workshops e três Game Jams por ano, além dos projetos que estão listados na aba do lado. Note também que cada membro nosso pode ter empreendimentos independentes em que você pode se envolver - procure nossos contatos página da [Coordenadoria](https://github.com/GamuxUnicamp/wiki/wiki/Coordenadoria), em nossas redes sociais no [Facebook](https://www.facebook.com/Gamux/), no [Whatsapp](https://gamux-whatsapp.herokuapp.com/).
+Nosso objetivo é divulgar o conhecimento sobre o desenvolvimento e a indústria de jogos, principalmente digitais, para o maior público-alvo possível. Para isso, atualmente organizamos palestras, workshops e três Game Jams por ano, além dos projetos que estão listados na aba do lado. Note também que cada membro nosso pode ter empreendimentos independentes em que você pode se envolver - procure nossos contatos página da [Coordenadoria](https://github.com/GamuxUnicamp/wiki/wiki/Coordenadoria), em nossas redes sociais no [Facebook](https://www.facebook.com/Gamux/), e no [Whatsapp](https://gamux-whatsapp.herokuapp.com/).
 
 ## Quem faz parte do Gamux?
 A gestão do grupo é constítuida em maioria por estudantes de computação da região de Campinas, assim como os participantes de nossos eventos e projetos. Temos sedes na Unicamp, PUC-Campinas, FACAMP e, em breve, na Metrocamp.
