@@ -18,7 +18,8 @@
   * [Piskel - Free online sprite editor](https://www.piskelapp.com/)
   * [Silentspy/terrariaxnb2png: Simple xnb 2 png converter - GitHub](https://github.com/Silentspy/terrariaxnb2png)
 * ## Tutoriais
-  * [2D Will Never Die](https://2dwillneverdie.com/tutorial)
+  * [Workshop de Pixel Art](https://drive.google.com/file/d/1NQikfsyeC_UKxfB_fQA5cLAXAb4OMpSK/view?usp=sharing)
+  * [2D Will Never Die](https://2dwillneverdie.com/tutorial
   * [30 Excellent Pixel Art Tutorials For Pixel Lovers](https://www.hongkiat.com/blog/pixel-art-tutorials/)
   * [HD Index Painting in Photoshop - Dan Fessler](http://danfessler.com/blog/hd-index-painting-in-photoshop)
   * [Pixel Art Tutorial - Arjan Westerdiep](http://www.drububu.com/tutorial/)
