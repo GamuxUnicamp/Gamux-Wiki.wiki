@@ -16,5 +16,5 @@ Gostaríamos de lembrá-los também que *baixar material pirata na rede da Unica
 Os restaurantes do campus estarão fechados no fim de semana, então planeje-se para pedir comida ou comer em restaurantes próximos. Os organizadores do evento recomendarão algumas opções e comprarão pizzas/lanches se possível.
 
 Para contato com a organização e outros participantes, entre nos grupos de WhatsApp:
-Entre no grupo de WhatsApp do Gamux: Gamux-WhatsApp.herokuapp.com
-Entre no grupo de WhatsApp da Global Game Jam: https://chat.whatsapp.com/FtkYsmD34lT9xNq2z0YEN7
+- Grupo de WhatsApp do Gamux: Gamux-WhatsApp.herokuapp.com
+- Grupo de WhatsApp da Global Game Jam: https://chat.whatsapp.com/FtkYsmD34lT9xNq2z0YEN7
