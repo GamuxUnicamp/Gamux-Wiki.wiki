@@ -1,4 +1,4 @@
-Caros participantes, com a jam se aproximando, gostaríamos de lembrá-los que, por ser um evento de 48/24 horas, talvez alguns itens façam falta. Apesar de não ser obrigatório, se possível aconselhamos trazer:
+Caros participantes, com a jam se aproximando, gostaríamos de lembrá-los que, por ser um evento de 48 horas, talvez alguns itens façam falta. Apesar de não ser obrigatório, se possível aconselhamos trazer:
 
 - Caneca: *NÃO* teremos copos de plástico.
 - Computador (notebook ou desktop), régua, extensão, carregadores, adaptadores: infelizmente, o Gamux não tem computadores nem material para empréstimo.
@@ -14,3 +14,7 @@ Caros participantes, com a jam se aproximando, gostaríamos de lembrá-los que, 
 Gostaríamos de lembrá-los também que *baixar material pirata na rede da Unicamp é proibido!* - Baixe todos os seus softwares e configure seu ambiente de trabalho em casa.
 
 Os restaurantes do campus estarão fechados no fim de semana, então planeje-se para pedir comida ou comer em restaurantes próximos. Os organizadores do evento recomendarão algumas opções e comprarão pizzas/lanches se possível.
+
+Para contato com a organização e outros participantes, entre nos grupos de WhatsApp:
+Entre no grupo de WhatsApp do Gamux: Gamux-WhatsApp.herokuapp.com
+Entre no grupo de WhatsApp da Global Game Jam: https://chat.whatsapp.com/FtkYsmD34lT9xNq2z0YEN7
