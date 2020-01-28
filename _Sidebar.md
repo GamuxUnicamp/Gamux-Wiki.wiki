@@ -10,6 +10,7 @@
   * [[Atas de Reunião]]
 * [[Game Jams do Gamux]]
 * [[Workshops do Gamux]]
+* [[Recomendações para game jams]]
 
 **Tutoriais e Links**
 * [[Programação de Jogos, Game Design e Game Engines]]
