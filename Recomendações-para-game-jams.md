@@ -1,4 +1,4 @@
-Caros participantes, com a jam se aproximando, gostaríamos de lembrá-los que, por ser um evento de 48 horas, talvez alguns itens façam falta. Apesar de não ser obrigatório, se possível aconselhamos trazer:
+Caros participantes, com a jam se aproximando, gostaríamos de lembrá-los que, por ser um evento de 48 horas (ou 24 horas), talvez alguns itens façam falta. Apesar de não ser obrigatório, se possível aconselhamos trazer:
 
 - Caneca: *NÃO* teremos copos de plástico.
 - Computador (notebook ou desktop), régua, extensão, carregadores, adaptadores: infelizmente, o Gamux não tem computadores nem material para empréstimo.
@@ -18,3 +18,4 @@ Os restaurantes do campus estarão fechados no fim de semana, então planeje-se 
 Para contato com a organização e outros participantes, entre nos grupos de WhatsApp:
 - Grupo de WhatsApp do Gamux: [Gamux-WhatsApp.herokuapp.com](Gamux-WhatsApp.herokuapp.com)
 - Grupo de WhatsApp da Global Game Jam: https://chat.whatsapp.com/FtkYsmD34lT9xNq2z0YEN7
+- Grupo de WhatsApp da Meeting Jam: https://chat.whatsapp.com/FV3grVCs7id1tGi6uCe6x1
