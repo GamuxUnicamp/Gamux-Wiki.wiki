@@ -1,3 +1,5 @@
+![](https://scontent.fvcp3-1.fna.fbcdn.net/v/t1.0-9/142690530_3186504584783490_5385055089269449861_n.png?_nc_cat=104&ccb=2&_nc_sid=730e14&_nc_ohc=EXwH8xKbexcAX9iV4kr&_nc_ht=scontent.fvcp3-1.fna&oh=4f6cd7e9d08f1a0ca1f5895d274e06ae&oe=6034F958)
+
 # O que é?
 A Global Game Jam é uma maratona mundial de desenvolvimento de jogos. O GAMUX sedia anualmente a Global Game Jam no Instituto de Computação da Unicamp, mas dessa vez vai ser online. Não deixe de conferir também as sedes dos nossos parceiros USPGameDev e FoG - Fellowship of the Game!
 
