@@ -36,11 +36,13 @@ Para participar, você precisa:
 Acompanhe a página do GAMUX no Facebook (https://facebook.com/Gamux) e entre em nosso grupo de WhatsApp (Gamux-WhatsApp.herokuapp.com), sempre divulgamos nossos eventos lá.
 
 # Cronograma
-Na sede do GAMUX, a Global Game Jam vai começar dia 27 de janeiro, às 17h, com uma *abertura*. Nessa abertura, teremos um podcast dos membros do Devtalk com dicas de desenvolvimento de jogos, uma palestra (a confirmar) e a revelação do tema e dos achievements (desafios opcionais) da Global Game Jam.
+No dia 26/01, às 20h, teremos um podcast com Miguel Paolino e Lucas Pereira, do servidor de Discord Devtalk: "um talk sobre como fazer uma jam divertida e que some para o seu currículo!".
+
+Dia 27 de janeiro, às 17h, a jam começa oficialmente com a *abertura*. Nessa abertura, revelaremos o tema e os achievements (desafios opcionais) da Global Game Jam, numa videoconferência do Discord.
 
 Depois disso, as equipes estão livres para desenvolver seus projetos. 
 
-Encerraremos o evento no dia 31 de janeiro. 20h será o prazo máximo para submeter os jogos na página da Global Game Jam, e 21h teremos as *apresentações*, onde cada equipe pode falar um pouco sobre seu jogo.
+Encerraremos o evento no dia 31 de janeiro. 20h será o prazo máximo para submeter os jogos na página da Global Game Jam, e então teremos as *apresentações*, onde cada equipe pode falar um pouco sobre seu jogo.
 
 # Contato do GAMUX
 Está com alguma dúvida? Tem alguma sugestão para melhorarmos essa página de informações, e/ou qualquer outra coisa relacionada a este evento? Mande um e-mail pra gente: contact@gamux.com.br
