@@ -9,6 +9,8 @@ Acompanhe-nos em nossas redes sociais!
 * **Página de Facebook**: https://www.facebook.com/Gamux/
 * **Grupo de Whatsapp**: https://gamux-whatsapp.herokuapp.com/
 * **Website oficial**: https://www.gamux.com.br/
+* **Twitter**: https://twitter.com/gamuxbrazil
+* **Instagram**: https://www.instagram.com/gamux.unicamp/
 
 # Perguntas Frequentes:
 
