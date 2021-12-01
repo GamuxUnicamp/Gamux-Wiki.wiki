@@ -6,6 +6,7 @@
 * [[História do Gamux (em breve!)]]
 
 **Eventos**
+* [Global Game Jam 2022](https://github.com/GamuxUnicamp/Gamux-Wiki/wiki/Informações---Global-Game-Jam-2022)
 * [[Reuniões Semanais do Gamux]]
   * [[Atas de Reunião]]
 * [[Game Jams do Gamux]]
