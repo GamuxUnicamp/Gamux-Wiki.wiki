@@ -1,1 +1,0 @@
-Mais informações sobre o evento em breve :)
